@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;400;700&display=swap');
+
+:root {
+    --neon-green: #39ff14;
+    --bright-orange: #ff8c00;
+    --dark-bg: #0a0a0c;
+    --card-bg: #161b22;
+    --text-color: #e6edf3;
+    --border-color: #30363d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: var(--text-color);
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.conteiner {
+    width: 100%;
+    max-width: 1000px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Card Principal */
+.card {
+    background: var(--card-bg);
+    width: 100%;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Topo e Títulos */
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid var(--bright-orange);
+    padding-bottom: 1rem;
+}
+
+h1, h2 {
+    font-family: 'Orbitron', sans-serif;
+    color: var(--bright-orange);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Botões Modernos */
+button {
+    cursor: pointer;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+.topo button {
+    background-color: var(--neon-green);
+    color: #000;
+    box-shadow: 0 0 10px rgba(57, 255, 20, 0.3);
+}
+
+.topo button:hover {
+    background-color: #fff;
+    box-shadow: 0 0 20px var(--neon-green);
+    transform: scale(1.05);
+}
+
+/* Tabela Responsiva */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th {
+    text-align: left;
+    color: var(--neon-green);
+    border-bottom: 2px solid var(--border-color);
+    padding: 15px;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid var(--border-color);
+    font-size: 0.95rem;
+}
+
+tr:hover {
+    background: rgba(255, 140, 0, 0.05);
+}
+
+/* Modais */
+.modal {
+    display: none; /* Controlado pelo JS */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(5px);
+    z-index: 100;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: var(--card-bg);
+    padding: 2.5rem;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 450px;
+    border: 2px solid var(--bright-orange);
+    box-shadow: 0 0 30px rgba(255, 140, 0, 0.2);
+}
+
+.modal-content label {
+    display: block;
+    margin-top: 1rem;
+    color: var(--neon-green);
+    font-weight: bold;
+    font-size: 0.8rem;
+}
+
+.modal-content input {
+    width: 100%;
+    padding: 10px;
+    background: #0d1117;
+    border: 1px solid var(--border-color);
+    color: white;
+    border-radius: 4px;
+    margin-top: 5px;
+    outline: none;
+}
+
+.modal-content input:focus {
+    border-color: var(--bright-orange);
+}
+
+.modal-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 2rem;
+}
+
+.modal-buttons button:first-child {
+    background: #333;
+    color: white;
+    flex: 1;
+}
+
+.modal-buttons button:last-child {
+    background: var(--bright-orange);
+    color: white;
+    flex: 2;
+}
+
+/* Media Queries para Celular */
+@media (max-width: 600px) {
+    .topo {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+
+    thead tr {
+        position: absolute;
+        top: -9999px;
+        left: -9999px;
+    }
+
+    tr {
+        border: 1px solid var(--border-color);
+        margin-bottom: 10px;
+    }
+
+    td {
+        border: none;
+        position: relative;
+        padding-left: 50%;
+        text-align: right;
+    }
+
+    td:before {
+        content: attr(data-label); /* Requer adicionar data-label no HTML se quiser nomes das colunas no mobile */
+        position: absolute;
+        left: 10px;
+        width: 45%;
+        text-align: left;
+        font-weight: bold;
+        color: var(--neon-green);
+    }
+}

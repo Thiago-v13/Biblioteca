@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='style.css'>
+    
+</head>
+<body>
+    <div class="conteiner">
+
+    <div class="card">
+
+    <div class="topo">
+    <h1>Livros</h1>
+    <button onclick="abrirModalAdicionar()">Adicionar livro</button>
+</div>
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Titulo</th>
+            <th>Autor</th>
+            <th>Publicação</th>
+            <th>Disponivel</th>
+        </tr>
+    </thead>
+
+    <tbody id="tabelaLivros">
+
+    </tbody>
+</table>
+</div>
+</div>
+
+<div class="modal" id="modalAdicionar">
+    <div class="modal-content">
+        <h2>Adicionar Livro</h2>
+        <Label>Titulo</Label>
+        <input id="tituloAdd">
+
+        <Label>Autor</Label>
+        <input id="autorAdd">
+
+        <Label>Publicação</Label>
+        <input id="anoPublicacaoAdd">
+
+       <Label>Disponivel</Label>
+       <input id="disponivelAdd">
+
+        <div class="modal-buttons">
+            <button onclick="fecharModal('modalAdicionar')">Cancelar</button>
+            <button onclick="criar()">Salvar</button>    
+        </div>
+
+    </div>
+</div>
+<div class="modal" id="modalEditar">
+    <div class="modal-content">
+    <h2>Editar Livro</h2>
+    <input id="idEdit" hidden>
+
+    <Label>Titulo</Label>
+    <input id="tituloEdit">
+
+    <Label>Autor</Label>
+    <input id="autorEdit">
+
+    <Label>Publicação</Label>
+    <input id="anoPublicacaoEdit">
+
+
+    <Label>Disponivel</Label>
+    <input id="disponivelEdit">
+
+    <div class="modal-buttons">
+        <button onclick="fecharModal('modalEditar')">Cancelar</button>
+        <button onclick="atualizar()">Atualizar</button>
+    </div>
+
+</div>
+</div>
+<script src='script.js'></script>
+</body>
+</html>

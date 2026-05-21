@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Usuarios</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='usuarios.css'>
+    
+</head>
+<body>
+    <body>
+        <div class="conteiner">
+    
+        <div class="card">
+    
+        <div class="topo">
+        <h1>Usuarios</h1>
+        <button onclick="abrirModalAdicionar()">Adicionar usuario</button>
+    </div>
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Email</th>
+                <th>Senha</th>
+                
+            </tr>
+        </thead>
+    
+        <tbody id="tabelaUsuario">
+    
+        </tbody>
+    </table>
+    </div>
+    </div>
+    
+    <div class="modal" id="modalAdicionar">
+        <div class="modal-content">
+            <h2>Adicionar Usuario</h2>
+            <Label>Email</Label>
+            <input id="emailAdd">
+    
+            <Label>Senha</Label>
+            <input id="senhaAdd">
+    
+         
+            <div class="modal-buttons">
+                <button onclick="fecharModal('modalAdicionar')">Cancelar</button>
+                <button onclick="criar()">Salvar</button>    
+            </div>
+    
+        </div>
+    </div>
+    <div class="modal" id="modalEditar">
+        <div class="modal-content">
+
+            <input id="idEdit" hidden>
+            
+            <Label>Email</Label>
+            <input id="emailEdit">
+    
+            <Label>Senha</Label>
+            <input id="senhaEdit">
+    
+        <div class="modal-buttons">
+            <button onclick="fecharModal('modalEditar')">Cancelar</button>
+            <button onclick="atualizar()">Atualizar</button>
+        </div>
+    
+
+    <script src='usuarios.js'></script>
+</body>
+</html>

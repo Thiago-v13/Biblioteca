@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Biblioteca-Login</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='login.css'>
+   
+</head>
+<body>
+  <div class="login-card"></div>
+  <div class="modal">
+  <h2>Biblioteca</h2>
+
+  <div class="input-group">
+    <label>E-mail</label>
+    <input type="email" id="email" placeholder="Digite seu e-mail">
+  </div>
+  <div class="input-group">
+    <label>Senha</label>
+    <input type="password" id="password" placeholder="Digite sua senha">
+  </div>
+
+  <button onclick="efetuarLogin()">Entrar</button>
+  <div class="footer">
+    Sistema de cadastro de livros
+ </div>   
+</div>
+
+  <div class="error" id="erro">
+    Usuário ou Senha Inválidos
+  </div>
+
+ 
+ 
+    <script src='login.js'></script>
+</body>
+</html>
